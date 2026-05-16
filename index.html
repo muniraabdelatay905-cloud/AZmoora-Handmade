@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AZmoora Handmade</title> 
+
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+   <div class="dashboard">
+   <div class="sidebar">
+   <h2>AZmoora 💜</h2>
+    <ul>
+       <li>🏠 Dashboard</li>
+        <li>🛍 Products</li>
+        <li>📦 Orders</li>
+        <li>👥 Customers</li>
+    </ul></div>
+
+    <div class="main-content">
+     <section class="hero">
+
+        <div class="hero-content">
+
+            <img src="images/logo.png" alt="AZmoora Handmade">
+
+            <h1>AZmoora Handmade 💜</h1>
+
+            <p class="quote">
+                كل قطعة هنا مش بس معمولة بإيد... <br>
+                دي معمولة بقلب كمان 💖
+            </p>
+
+            <button>Shop Now</button>
+
+        </div>
+
+     </section>
+
+    <!-- Products Section -->
+
+    <section class="products">
+
+        <h2>Our Handmade Products ✨</h2>
+
+        
+         <!-- Stats -->
+
+    <div class="stats">
+
+    <div class="stat-card">
+        <h3>20+</h3>
+        <p>Products</p>
+    </div>
+
+    <div class="stat-card">
+        <h3>150+</h3>
+        <p>Orders</p>
+    </div>
+
+    <div class="stat-card">
+        <h3>95+</h3>
+        <p>Customers</p>
+    </div>
+
+    </div>
+        <!--رجعي علي الجزء دا-->
+    <div class="search-box">
+
+            <input 
+                type="text"
+                id="searchInput"
+                placeholder="Search products..."
+                onkeyup="searchProducts()"
+            >
+
+    </div>
+
+        
+    <!--product -->
+    <div class="products-container">
+    <div class="product-card">
+        <img src="images/product2.jpg" alt="AZmoora">
+         <h3>Accessories</h3>
+        <p>Elegant handmade style 🌸</p>
+        <button onclick="buyNow()">Custom Order</button>
+    </div>
+
+    <div class="product-card">
+        <img src="images/product3.jpg" alt="Azmoora">
+        <h3>Handmade Bag</h3>
+        <p>Accessories</p>
+        <p>Soft handmade accessories ✨</p>
+        <button onclick="buyNow()">Custom Order</button>
+    </div>
+
+    <div class="product-card">
+        <img src="images/product4.jpg" alt="AZmoora">
+        <h3>Gift Box</h3>
+        <p>Perfect handmade gift 💖</p>
+        <button onclick="buyNow()">Custom Order</button>
+    </div>
+
+    <div class="product-card">
+        <img src="images/product5.jpg" alt="AZmoora">
+        <h3>Phone Holder</h3>
+        <p>Cute handmade design 💜</p>
+        <button onclick="buyNow()">Custom Order</button>
+    </div>
+
+    <div class="product-card">
+        <img src="images/product6.jpg" alt="AZmoora">
+        <h3>Crochet Bunny</h3>
+        <p>Made carefully with love 🐰</p>
+        <button onclick="buyNow()">Custom Order</button>
+    </div>
+
+    <div class="product-card">
+        <img src="images/product7.jpg" alt="AZmoora">
+        <h3>Flower Bouquet</h3>
+        <p>Forever handmade flowers 🌸</p>
+        <button onclick="buyNow()">Custom Order</button>
+    </div>
+
+    <div class="product-card">
+        <img src="images/product9.jpg" alt="Azmoora">
+        <h3>Decor Pieces</h3>
+        <p>Beautiful room decoration 💜</p>
+        <button onclick="buyNow()">Custom Order</button>
+    </div>
+
+    <div class="product-card">
+        <img src="images/product10.jpg" alt="AZmoora">
+        <h3>Crochet Bear</h3>
+        <p>Soft handmade teddy 🧸</p>
+        <button onclick="buyNow()">Custom Order</button>
+    </div>
+
+    <div class="product-card">
+        <img src="images/product11.jpg" alt="Azmoora">
+        <h3>Hair Accessories</h3>
+        <p>Girly handmade touch 💕</p>
+        <button onclick="buyNow()">Custom Order</button>
+    </div>
+
+    <div class="product-card">
+        <img src="images/product12.jpg" alt="Azmoora">
+        <h3>Tote Bag</h3>
+        <p>Daily handmade elegance ✨</p>
+        <button onclick="buyNow()">Custom Order</button>
+    </div>
+
+    <div class="product-card">
+        <img src="images/product13.jpg" alt="AZmoora">
+        <h3>Crochet Heart</h3>
+        <p>Made with care and love 💜</p>
+        <button onclick="buyNow()">Custom Order</button>
+    </div>
+
+    <div class="product-card">
+        <img src="images/product14.jpg" alt="AZmoora">
+        <h3>Bookmarks</h3>
+        <p>Cute reading accessories 📚</p>
+        <button onclick="buyNow()">Custom Order</button>
+    </div>
+
+    <div class="product-card">
+        <img src="images/product15.jpg" alt="AZmoora">
+        <h3>Knitted Doll</h3>
+        <p>Handmade doll design 🧶</p>
+        <button onclick="buyNow()">Custom Order</button>
+    </div>
+
+    
+
+    <div class="product-card">
+        <img src="images/product17.jpg" alt="Azmoora">
+        <h3>Handmade Basket</h3>
+        <p>Elegant storage style 💖</p>
+        <button onclick="buyNow()">Custom Order</button>
+    </div>
+
+    <div class="product-card">
+        <img src="images/product18.jpg" alt="Azmoora">
+        <h3>Decor Frame</h3>
+        <p>Unique handmade decoration 🌸</p>
+        <button onclick="buyNow()">Custom Order</button>
+    </div>
+
+    <div class="product-card">
+        <img src="images/product19.jpg" alt="AZmoora">
+        <h3>Crochet Pillow</h3>
+        <p>Comfort with handmade art 💜</p>
+        <button onclick="buyNow()">Custom Order</button>
+    </div>
+
+    <div class="product-card">
+        <img src="images/product20.jpg" alt="AZmoora">
+        <h3>Handmade Set</h3>
+        <p>Special collection for gifts ✨</p>
+        <button onclick="buyNow()">Custom Order</button>
+    </div>
+
+    </div>
+
+    </section>
+
+    <!-- About Section -->
+
+    <section class="about">
+
+        <h2>About AZmoora 💜</h2>
+
+        <p>
+            AZmoora Handmade creates unique handmade products crafted with love, creativity, and attention to every detail.
+            Every piece is specially made to bring warmth, beauty, and happiness.
+        </p>
+
+    </section>
+
+    <!-- Footer -->
+      </div>
+   
+      <footer>
+
+        <h3>AZmoora Handmade 💖</h3>
+
+        <p>
+            Handmade with love and creativity ✨
+        </p>
+
+        <div class="socials">
+
+            <a href="#">Instagram</a>
+            <a href="#">WhatsApp</a>
+            <a href="#">Facebook</a>
+
+        </div>
+
+    </footer>
+    <script src="script.js"></script>
+
+</body>
+</html>
